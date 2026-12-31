@@ -31,6 +31,15 @@
       text-wrap: balance;
     }
 
+    small {
+      display: block;
+      margin-top: 0.25rem;
+      color: #58636b;
+      font-size: clamp(0.875rem, 4.25vw, 0.9375rem);
+    }
+
+    time { white-space: nowrap; }
+
     address {
       display: flex;
       flex-wrap: wrap;
@@ -52,7 +61,7 @@
     }
 
     @media (max-width: 32rem) {
-      main { padding-top: 16vh; }
+      main { padding-top: clamp(2rem, 30vh - 7.5rem, 8rem); }
       body { font-size: 1.0625rem; }
     }
   </style>
@@ -62,6 +71,10 @@
     <h1>Haiqing Ma</h1>
     <p>I’m an undergraduate studying Intelligent Sensing Engineering at Harbin Institute of Technology.</p>
     <p>I work on reinforcement learning for legged robots and depth estimation from light-field images.</p>
+    <p>
+      I’m interning at City University of Hong Kong (Dongguan).
+      <small><time datetime="2026-11-15">Nov 15, 2026</time> – <time datetime="2027-01-15">Jan 15, 2027</time> (expected)</small>
+    </p>
     <address>
       <a href="mailto:2023113484@stu.hit.edu.cn">2023113484@stu.hit.edu.cn</a>
       <a href="https://github.com/haiqingma989-cell">GitHub</a>
