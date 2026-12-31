@@ -1,350 +1,71 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Haiqing Ma</title>
-  <meta name="description" content="Haiqing Ma — undergraduate researcher at Harbin Institute of Technology working on fault-tolerant legged locomotion, reinforcement learning, sim-to-real transfer, and computational imaging.">
-
+  <meta name="description" content="Haiqing Ma, an undergraduate at Harbin Institute of Technology working on legged robotics and light-field imaging.">
   <style>
     body {
-      font-family: Arial, Helvetica, sans-serif;
-      max-width: 760px;
-      margin: 64px auto;
-      padding: 0 24px;
-      line-height: 1.68;
-      color: #222;
-      background-color: #ffffff;
+      margin: 0;
+      background: #fdfcf9;
+      color: #363e45;
+      font: 1.125rem/1.65 system-ui, sans-serif;
+    }
+
+    main {
+      max-width: 36rem;
+      margin: 0 auto;
+      padding: clamp(4rem, 24vh, 15rem) 1.5rem 4rem;
     }
 
     h1 {
-      font-size: 36px;
-      margin-bottom: 6px;
-      padding-bottom: 10px;
-      border-bottom: 1px solid #d8d8d8;
-    }
-
-    h2 {
-      margin-top: 34px;
-      margin-bottom: 12px;
-      font-size: 22px;
-      padding-bottom: 6px;
-      border-bottom: 1px solid #eeeeee;
+      margin: 0 0 1.5rem;
+      color: #17272e;
+      font: 400 clamp(2.75rem, 8vw, 3.75rem)/1.1 Georgia, serif;
+      letter-spacing: -0.035em;
     }
 
     p {
-      font-size: 16px;
-      margin: 10px 0;
+      margin: 0 0 0.875rem;
+      text-wrap: balance;
+    }
+
+    address {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem 1.75rem;
+      margin-top: 1.75rem;
+      font-size: 1rem;
+      font-style: normal;
     }
 
     a {
-      color: #1f5f99;
-      text-decoration: none;
+      color: #176053;
+      text-decoration-color: #91b5ab;
+      text-underline-offset: 0.25em;
+      overflow-wrap: anywhere;
     }
 
-    a:hover {
-      text-decoration: underline;
+    a:hover, a:focus-visible {
+      text-decoration-color: currentColor;
     }
 
-    .subtitle {
-      margin-top: 4px;
-      color: #555;
-      font-size: 17px;
-    }
-
-    .contact {
-      margin-top: 16px;
-      color: #333;
-    }
-
-    .research-item {
-      margin-top: 18px;
-    }
-
-    .research-item + .research-item {
-      margin-top: 26px;
-    }
-
-    .demo {
-      margin: 16px 0 6px;
-    }
-
-    .demo video {
-      display: block;
-      width: 100%;
-      background: #000;
-      border-radius: 4px;
-    }
-
-    .demo figcaption {
-      margin-top: 6px;
-      color: #666;
-      font-size: 14px;
-    }
-
-    .research-title {
-      font-weight: bold;
-      font-size: 16px;
-    }
-
-    .research-meta {
-      color: #666;
-      font-size: 14px;
-      margin-top: 2px;
-    }
-
-    .note {
-      color: #777;
-      font-size: 14px;
-    }
-
-    .compact-list {
-      margin: 8px 0;
-      padding-left: 22px;
-    }
-
-    .compact-list li {
-      margin: 6px 0;
-    }
-
-    .footer {
-      margin-top: 48px;
-      padding-top: 16px;
-      border-top: 1px solid #eeeeee;
-      color: #777;
-      font-size: 14px;
-    }
-
-    @media (max-width: 600px) {
-      body {
-        margin: 36px auto;
-        padding: 0 18px;
-      }
-
-      h1 {
-        font-size: 30px;
-      }
+    @media (max-width: 32rem) {
+      main { padding-top: 16vh; }
+      body { font-size: 1.0625rem; }
     }
   </style>
 </head>
-
 <body>
-
-  <h1>Haiqing Ma</h1>
-
-  <p class="subtitle">
-    Undergraduate Researcher · Harbin Institute of Technology
-  </p>
-
-  <p>
-    I am an undergraduate student in
-    <strong>Intelligent Sensing Engineering</strong>
-    at Harbin Institute of Technology, expected to graduate in June 2027.
-    My academic interests include robotics, reinforcement learning, and
-    computational imaging.
-  </p>
-
-  <p class="contact">
-    <strong>Email:</strong>
-    <a href="mailto:2023113484@stu.hit.edu.cn">
-      2023113484@stu.hit.edu.cn
-    </a>
-    <br>
-
-    <strong>Institution:</strong>
-    Harbin Institute of Technology
-    <br>
-
-    <strong>GitHub:</strong>
-    <a href="https://github.com/haiqingma989-cell">
-      github.com/haiqingma989-cell
-    </a>
-  </p>
-
-
-  <h2>Research Interests</h2>
-
-  <p>
-    Robotics, reinforcement learning, and computational imaging.
-  </p>
-
-  <p>
-    My current work spans fault-tolerant hexapod locomotion and light-field
-    computational imaging, with an emphasis on interpretable learning-based
-    control, hardware validation, and practical vision pipelines.
-  </p>
-
-
-  <h2>Publications &amp; Manuscripts</h2>
-
-  <div class="research-item">
-    <div class="research-title">
-      H. Ma, H. Qin, Z. Lu, and J. Wang, “Gait Compensation Using Reinforcement
-      Learning for a Hexapod Robot with Partial Leg Degradation.”
-    </div>
-
-    <div class="research-meta">
-      Manuscript in preparation; intended for submission to
-      <em>Biomimetic Intelligence and Robotics</em> (BIROB)
-    </div>
-
-    <figure class="demo">
-      <video controls playsinline preload="metadata"
-             poster="assets/hexapod-gait-compensation-poster.jpg"
-             aria-label="Hexapod gait compensation supplementary demo">
-        <source src="assets/hexapod-gait-compensation-demo.mp4" type="video/mp4">
-        Your browser does not support HTML5 video.
-        <a href="assets/hexapod-gait-compensation-demo.mp4">Download the demo video.</a>
-      </video>
-      <figcaption>
-        Supplementary demo: curriculum training, direct PPO, and prior-only
-        comparisons across tripod, tetrapod, and wave gaits in simulation and
-        hardware experiments.
-      </figcaption>
-    </figure>
-  </div>
-
-
-  <h2>Research</h2>
-
-  <div class="research-item">
-    <div class="research-title">
-      Residual Reinforcement Learning for Hexapod Gait Compensation
-    </div>
-
-    <div class="research-meta">
-      Mar 2026 – Present · First Author &amp; Project Lead · Advisor: Prof. Zhengang Lu
-    </div>
-
-    <p>
-      Developed a structured residual reinforcement learning method for
-      partial leg actuation degradation. Separate PPO policies for tripod,
-      tetrapod, and wave gaits adjust six interpretable gait variables while
-      preserving the prescribed coordination among the legs.
-    </p>
-
-    <p>
-      Built a MuJoCo-to-MiniHexa training and deployment pipeline using staged
-      curriculum learning and fixed calibration for simulation-to-hardware
-      transfer. Compared curriculum training with direct PPO under the same
-      interaction budget.
-    </p>
-
-    <p>
-      Validated the method in 45 hardware trials under severe front-left-leg
-      degradation, reducing average terminal lateral deviation by 68.7%
-      across three gait patterns.
-    </p>
-  </div>
-
-  <div class="research-item">
-    <div class="research-title">
-      White Image Calibration and Overlap Aware Processing for a Light Field Camera
-    </div>
-
-    <div class="research-meta">
-      Sep 2025 – Present · Research Project
-    </div>
-
-    <p>
-      Developed an overlap-aware white-image calibration pipeline for
-      microlens arrays, combining thresholding, watershed segmentation, and
-      Delaunay-based missing-center restoration.
-    </p>
-
-    <p>
-      Estimated microlens radii using midpoint gray-level scanning and
-      evaluated center and radius estimation over an overlap-ratio range of
-      0–30%.
-    </p>
-
-    <p>
-      Currently investigating EPI-based depth estimation and 3D
-      reconstruction, including multi-feature line-structure analysis,
-      sub-pixel disparity refinement, depth mapping, and point-cloud
-      reconstruction from light-field images.
-    </p>
-  </div>
-
-
-  <h2>Current Research Direction</h2>
-
-  <p>
-    I am interested in further developing learning and vision methods for
-    robotics, including fault-tolerant control, simulation-to-hardware
-    transfer, light-field depth estimation, and 3D reconstruction.
-  </p>
-
-
-  <h2>Additional Experience</h2>
-
-  <div class="research-item">
-    <div class="research-title">
-      Doubao Large Language Model (LLM) Data Annotation
-    </div>
-    <div class="research-meta">
-      Oct 2025 – Mar 2026 · Douyin–HIT Collaborative Project
-    </div>
-    <p>
-      Annotated and quality-checked model training data under standardized
-      specifications and documented ambiguous cases to maintain annotation
-      consistency.
-    </p>
-  </div>
-
-
-  <h2>Education</h2>
-
-  <p>
-    <strong>Harbin Institute of Technology</strong><br>
-    B.Eng. in Intelligent Sensing Engineering<br>
-    Sep 2023 – Jun 2027 · Weighted Average Score: 80.5/100 · IELTS 6.5
-  </p>
-
-  <p>
-    <strong>Selected Coursework:</strong> Linear Algebra and Analytic Geometry D
-    (90.0/100), Intelligent Visual Technology (90.9/100), C++ Programming B
-    (87.0/100), and Electrotechnics A (88.2/100).
-  </p>
-
-
-  <h2>Selected Honors</h2>
-
-  <ul class="compact-list">
-    <li>Gold Award, China International College Students' Innovation Competition — Team Member (2024)</li>
-    <li>National Second Prize, The 19th iCAN Innovation Contest Finals (China) — Core Team Member (2025)</li>
-    <li>National Second Prize, 11th National College Students' Statistical Modeling Competition — Team Leader (2025)</li>
-    <li>National Second Prize, University Student Competition – Five Minute Research Presentation (2024)</li>
-  </ul>
-
-
-  <h2>Technical Skills</h2>
-
-  <p><strong>Programming:</strong> Python, C++, MATLAB</p>
-  <p><strong>Machine Learning:</strong> RL, PPO, curriculum learning</p>
-  <p><strong>Robotics &amp; Simulation:</strong> MuJoCo, MiniHexa, AprilTag, inverse kinematics, simulation-to-hardware transfer</p>
-  <p><strong>Vision &amp; Imaging:</strong> Image processing, camera calibration, Hough-circle detection, connected-component analysis</p>
-  <p>
-    <strong>Software Registrations:</strong> SCp-WRPCA Based Defect Detection
-    Software for Orthogonal Square Grid Transparent Electromagnetic Shielding
-    Films (Reg. No. 2025SR1595008); Optimized WRPCA Based Defect Detection
-    Software for Orthogonal Circular Grid Transparent Electromagnetic
-    Shielding Films (Reg. No. 2025SR1594996).
-  </p>
-
-
-  <h2>Research Opportunities</h2>
-
-  <p>
-    I am currently applying for Fall 2027 MS/PhD programs in robotics,
-    reinforcement learning, computational imaging, and related areas.
-  </p>
-
-
-  <div class="footer">
-    Last updated: October 2026
-  </div>
-
+  <main>
+    <h1>Haiqing Ma</h1>
+    <p>I’m an undergraduate studying Intelligent Sensing Engineering at Harbin Institute of Technology.</p>
+    <p>I work on reinforcement learning for legged robots and depth estimation from light-field images.</p>
+    <address>
+      <a href="mailto:2023113484@stu.hit.edu.cn">2023113484@stu.hit.edu.cn</a>
+      <a href="https://github.com/haiqingma989-cell">GitHub</a>
+    </address>
+  </main>
 </body>
 </html>
